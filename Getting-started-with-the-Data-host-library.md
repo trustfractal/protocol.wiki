@@ -15,6 +15,7 @@ npm install TBA
 Add these permissions to your manifest file:
 
 ```
+"content_security_policy": "script-src 'self' 'wasm-eval' 'unsafe-eval'; object-src 'self'",
 p1, p2, p3
 ```
 
