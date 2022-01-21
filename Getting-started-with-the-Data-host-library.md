@@ -6,4 +6,18 @@ Reach out to us by opening a issue here on github or, if you are unable or unwil
 
 ## Getting started
 
+Install with
+
+```
+npm install TBA
+```
+
+Add these permissions to your manifest file:
+
+```
+p1, p2, p3
+```
+
+NOTE: We currently only support Manifest v.2. If you are using Manifest v.3, reach out to us to discuss our work-in-progress v.3 version.
+
 ## Reference implementation
