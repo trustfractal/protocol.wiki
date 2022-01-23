@@ -1,4 +1,12 @@
-# What the data host library is and what can it do
+## What the data host library is and what can it do
+
+The Fractal Protocol is a a blockchain-based protocol that can gather user data while securing it from malicious usage. This is possible as all of the data remains on the user's device while any access to it is controlled and anonymized. In exchange, the user is paid with some amount of FCL tokens.
+
+If you are a browser extension developer, you might be interested in integrating our data host library which essentially embeds our wallet in your extension. This allows the user to access the Fractal Protocol through your extension. In exchange, you might charge some amount of FCL or accept FCL as a payment option for your services.
+
+This document outlines how to use the library in your projects.
+
+If you are interested in how the underlying tech works, have a [read here](INSERT LINK HERE).
 
 ## Support
 
