@@ -15,10 +15,28 @@ npm install TBA
 Add these permissions to your manifest file:
 
 ```
-"content_security_policy": "script-src 'self' 'wasm-eval' 'unsafe-eval'; object-src 'self'",
-p1, p2, p3
+  "content_security_policy": "script-src 'self' 'wasm-eval' 'unsafe-eval'; object-src 'self'",
+  "permissions":[
+     "tabs",
+     "storage",
+     "unlimitedStorage"
+  ],
 ```
 
-NOTE: We currently only support Manifest v.2. If you are using Manifest v.3, reach out to us to discuss our work-in-progress v.3 version.
+***NOTE***: We currently only support Manifest v.2. If you are using Manifest v.3, reach out to us to discuss our work-in-progress v.3 version.
+
+In your *popup.html*, add somewhere the root element for our UI and include our script:
+
+```
+<head>
+     ...
+     <script defer src="data-host-build/popup.bundle.js"></script>
+</head>
+<body>
+     ...
+      <div id="fractal-data-host-container"></div>
+</body>
+```
+
 
 ## Reference implementation
